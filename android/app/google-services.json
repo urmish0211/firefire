@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1014871936420",
+    "project_id": "firenotifier-ab464",
+    "storage_bucket": "firenotifier-ab464.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014871936420:android:369f2c4f6b650b80eb0531",
+        "android_client_info": {
+          "package_name": "com.example.firefire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpLm2sQmS4K7iWl285XXu2PxqiIjAGsKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
